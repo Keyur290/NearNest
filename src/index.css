@@ -1,0 +1,10 @@
+/* Base reset; application layout and visual tokens live in App.css. */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+  text-align: left;
+}

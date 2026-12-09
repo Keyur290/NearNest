@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "NearNest",
+    "slug": "nearnest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "nearnest",
+    "ios": {
+      "bundleIdentifier": "com.nearnest.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow NearNest to access your photos to update your profile picture."
+      }
+    },
+    "android": {
+      "package": "com.nearnest.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow NearNest to access your photos to update your profile picture.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      "expo-notifications",
+      "expo-font"
+    ]
+  }
+}

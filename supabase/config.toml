@@ -1,0 +1,4 @@
+project_id = "nearnest"
+
+[functions.discover-events]
+verify_jwt = false
